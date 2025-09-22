@@ -1,0 +1,15 @@
+# ninja log v6
+5	442	7802514252092397	untitled_autogen/timestamp	5ad7cbed6209bc4b
+5	442	7802514252092397	untitled_autogen/mocs_compilation.cpp	5ad7cbed6209bc4b
+5	442	7802514252092397	C:/Users/jiuwei/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	5ad7cbed6209bc4b
+5	442	7802514252092397	C:/Users/jiuwei/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	5ad7cbed6209bc4b
+445	2194	7802514252527638	CMakeFiles/untitled.dir/untitled_autogen/mocs_compilation.cpp.obj	7d420e21bc93805b
+446	2240	7802514252527638	CMakeFiles/untitled.dir/main.cpp.obj	c5ae8d1d1526304e
+447	2398	7802514252527638	CMakeFiles/untitled.dir/mainwindow.cpp.obj	e2d994ae01470840
+2398	2537	7802514272088534	untitled.exe	4855455051c5e1dd
+19	115	7802514547491223	untitled_autogen/timestamp	5ad7cbed6209bc4b
+19	115	7802514547491223	untitled_autogen/mocs_compilation.cpp	5ad7cbed6209bc4b
+19	115	7802514547491223	C:/Users/jiuwei/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/untitled_autogen/timestamp	5ad7cbed6209bc4b
+19	115	7802514547491223	C:/Users/jiuwei/Documents/untitled/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/untitled_autogen/mocs_compilation.cpp	5ad7cbed6209bc4b
+115	1784	7802514548597694	CMakeFiles/untitled.dir/mainwindow.cpp.obj	e2d994ae01470840
+1784	1907	7802514565135981	untitled.exe	4855455051c5e1dd
